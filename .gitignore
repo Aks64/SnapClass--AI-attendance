@@ -1,0 +1,8 @@
+.env
+.vscode
+*.pyc
+__pycahe__/
+venv/
+.streamlit/
+dist/
+.DS_Stor
